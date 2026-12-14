@@ -6,15 +6,6 @@
 
 This is a template repository for Python projects.
 
-## GitHub Actions Permissions Setup
-
-The version-bump workflow creates pull requests, which requires the following setting to be enabled:
-
-1. Go to the **Settings** tab of your repository.
-2. On the left-hand menu, select **Actions/General**.
-3. Under the **Workflow permissions** section, enable **`Allow GitHub Actions to create and approve pull requests`**.
-4. Save the changes.
-
 ## Project Name Setup
 
 Replace `project-name` with your project name in the following files:
@@ -40,6 +31,15 @@ Replace `project-name` with your project name in the following files:
   replace = 'name = "project-name"\nversion = "{new_version}"'     # Replace with your project name
   regex = true
   ```
+
+## GitHub Actions Permissions Setup
+
+The version-bump workflow creates pull requests, which requires the following setting to be enabled:
+
+1. Go to the **Settings** tab of your repository.
+2. On the left-hand menu, select **Actions/General**.
+3. Under the **Workflow permissions** section, enable **`Allow GitHub Actions to create and approve pull requests`**.
+4. Save the changes.
 
 ## Required Status Check
 
